@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleMarketApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+768330fe55fea320f35d58d7a5f2d43bf9202dd1")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleMarketApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleMarketApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
